@@ -5,7 +5,7 @@ const RANKS = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']
 const SYM = { H: '♥', D: '♦', C: '♣', S: '♠' };
 const SUIT_NAME = { H: 'Hearts', D: 'Diamonds', C: 'Clubs', S: 'Spades' };
 const RANK_NAME = { A: 'Ace', J: 'Jack', Q: 'Queen', K: 'King', JOKER: 'Joker' };
-const TARGET = 2100;
+const TARGET = 1600;
 const CARDS = {};          // immutable registry: id -> {id, suit, rank}
 let G = null;              // single source of truth
 
@@ -15,7 +15,7 @@ const rankPos = r => (r === 'A' ? 1 : r === 'J' ? 11 : r === 'Q' ? 12 : r === 'K
 const posRank = p => (p === 1 || p === 14 ? 'A' : p === 11 ? 'J' : p === 12 ? 'Q' : p === 13 ? 'K' : String(p));
 const cardName = c => (c.rank === 'JOKER' ? 'Joker' : `${RANK_NAME[c.rank] || c.rank} of ${SUIT_NAME[c.suit]}`);
 function cardPoints(c) {
-  if (c.rank === 'JOKER') return 50;
+  if (c.rank === 'JOKER') return 100;
   if (c.rank === '2' || c.rank === 'A') return 20;
   return rankPos(c.rank) >= 8 ? 10 : 5;
 }
