@@ -10,10 +10,10 @@
 /* ---------- 1. Design tokens ---------- */
 :root{
   /* felt */
-  --felt-hi:#1f7a43; --felt:#14532d; --felt2:#0a3219; --felt-deep:#06170d;
+  --felt-hi:#2563eb; --felt:#1e3a8a; --felt2:#0f172a; --felt-deep:#060b19;
   /* gold */
-  --gold:#f5c542; --gold-hi:#fbe08a; --gold-lo:#c8921a;
-  --gold-line:rgba(245,197,66,.42); --gold-faint:rgba(245,197,66,.18);
+  --gold:#38bdf8; --gold-hi:#bae6fd; --gold-lo:#0284c7;
+  --gold-line:rgba(56,189,248,.42); --gold-faint:rgba(56,189,248,.18);
   /* neutrals */
   --cream:#fbf6e6; --paper:#fffdf6; --text:#f6f0dc;
   --red:#c8102e; --ink:#14171c;
